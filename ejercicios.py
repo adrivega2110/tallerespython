@@ -38,12 +38,16 @@ quintales = float(input("Ingrese la cantidad de quintales: "))
 kilogramos = quintales * 100
 print(f"\n{quintales} quintal(es) equivalen a {kilogramos} kilogramos.")
 
+# ejercicio 8 llamadas operados 1 y dos 
+ 
 
 
 
 
-#ejercicio  10 se calcula el tiempo y la disntacia
+
+#ejercicio  10 se calcula el tiempo y la distacia
 tiempo_dia1=float(input("cuantos minutos duro el entrenamiento? ")) 
+
 distancia_dia1=float(input("cual fue la distancia recorridea durante el entreanmiento en metros? "))
 
 tiempo_dia2=float(input("cuantos minutos duro el entrenamiento? ")) 
@@ -51,21 +55,16 @@ distancia_dia2=float(input("cual fue la distancia recorridea durante el entreanm
 
 tiempo_dia3=float(input("cuantos minutos duro el entrenamiento? ")) 
 distancia_dia3=float(input("cual fue la distancia recorridea durante el entreanmiento en metros? "))
-
-#totales
-
+#total
 total_final_tiempo = tiempo_dia1 + tiempo_dia2 + tiempo_dia3
-total_final_disntacia = distancia_dia1 + distancia_dia2 + distancia_dia3
-
-promedio=total_final_disntacia / total_final_tiempo
-
-print(f"en la semana entrenaste {total_final_tiempo} minutos y recorriste {total_final_disntacia} metros. Tu promedio semanal fue: {promedio} m/min")
+total_final_distancia = distancia_dia1 + distancia_dia2 + distancia_dia3
+promedio=total_final_distancia / total_final_tiempo
+print(f"en la semana entrenaste {total_final_tiempo} minutos y recorriste {total_final_distancia} metros. Tu promedio semanal fue: {promedio} m/min")
 
 
-
-#ejercicio #11
+#ejercicio #11 herencia 
 herencia=float(input("ingrese el valor de la herencia: "))
-#el enunciado tiene valores incorrectos porque al sumar los porcentajes da mas del 100%
+
 esposa= 0.40
 hijo1=0.30
 hijo2=0.20
@@ -76,8 +75,8 @@ total_hijo1= herencia * hijo1
 total_hijo2= herencia * hijo2
 total_hijo3= herencia * hijo3
 total_hijo4= herencia * hijo4
-print(f"a cada cada persona le corresponde: \n esposa: {total_esposa} \n hijo 1: {total_hijo1}\n hijo 2: {total_hijo2}\n hijo 3:{total_hijo3}\n hijo 4: {total_hijo4}")
 
+print(f"a cada cada persona le corresponde: \n esposa: {total_esposa} \n hijo 1: {total_hijo1}\n hijo 2: {total_hijo2}\n hijo 3:{total_hijo3}\n hijo 4: {total_hijo4}")
 
 
 #ejercicio #13
